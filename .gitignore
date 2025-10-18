@@ -1,0 +1,93 @@
+allure-results/
+screenshots/
+screenshot/
+test-output/
+build/
+
+opencart.log
+
+   ../../.bash_history
+        ../../.eclipse/
+        ../../.gitconfig
+        ../../.m2/
+        ../../.p2/
+        ../../.vscode/
+        ../../AppData/
+        ../../Desktop/
+        ../../Documents/
+        ../../Downloads/
+        ../../Favorites/
+        ../../Katalon Studio/
+        ../../Links/
+        ../../Music/
+        ../../NTUSER.DAT
+        ../../NTUSER.DAT{99da2b80-caba-11ef-a69c-a49e870b4a9a}.TM.blf
+        ../../NTUSER.DAT{99da2b80-caba-11ef-a69c-a49e870b4a9a}.TMContainer00000000000000000001.regtrans-ms
+        ../../NTUSER.DAT{99da2b80-caba-11ef-a69c-a49e870b4a9a}.TMContainer00000000000000000002.regtrans-ms
+        ../../OneDrive/
+        ../../Pictures/
+        ../../Videos/
+        ../
+        ../../eclipse/
+        ../../ntuser.dat.LOG1
+        ../../ntuser.dat.LOG2
+        ../../ntuser.ini
+        ../../selenium-server-4.35.0.jar
+
+##############################
+## Java
+##############################
+.mtj.tmp/
+*.class
+*.metadata
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+*.log
+##############################
+## Maven
+##############################
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+pom.xml.bak
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+.mvn
+
+##############################
+## IntelliJ
+##############################
+out/
+.idea/
+.idea_modules/
+*.iml
+*.ipr
+*.iws
+##############################
+## Eclipse
+##############################
+.settings/
+bin/
+tmp/
+.metadata
+.classpath
+.project
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.factorypath
+
+## OS X
+##############################
+.DS_Store
